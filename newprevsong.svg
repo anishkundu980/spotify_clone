@@ -1,0 +1,8 @@
+<svg class="control-btn" viewBox="0 0 100 100">
+  <!-- Left Bar -->
+  <rect x="20" y="25" width="8" height="50" fill="white"/>
+  
+  <!-- Double Triangle -->
+  <polygon points="70,25 40,50 70,75" fill="white"/>
+  <polygon points="50,25 20,50 50,75" fill="white"/>
+</svg>
